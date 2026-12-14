@@ -1,6 +1,11 @@
 # Splits SDK
 
-Developer tools for integrating with the 0xSplits contracts and subgraph data
+> [!WARNING]
+> **Splits no longer maintains this SDK, its hosted data API (`api.splits.org`), the protocol Explorer or the protocol docs site.** The contracts are not affected: they still run onchain. For contract addresses, docs and step-by-step guides, go to [0xSplits/protocol](https://github.com/0xSplits/protocol).
+
+Methods that read from or write to the chain still work with your own RPC; methods that use the data API (`DataClient` and a few transaction methods that look up contract data through it) don't. See [which methods still work](packages/splits-sdk/README.md#which-methods-still-work).
+
+Developer tools for integrating with the 0xSplits contracts
 
 ## Packages
 
@@ -55,7 +60,6 @@ To unlink the package, run:
 ```bash
 yalc remove @0xsplits/splits-sdk
 ```
-
 
 ### Update versions and prepare for npm publish
 
