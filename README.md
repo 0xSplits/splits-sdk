@@ -1,6 +1,11 @@
 # Splits SDK
 
-Developer tools for integrating with the 0xSplits contracts and subgraph data
+> [!WARNING]
+> **This SDK is no longer maintained.** Splits has shut down the protocol Explorer, the protocol docs site and the hosted data API (`api.splits.org`). The contracts are not affected: they still run onchain. For contract addresses, docs and step-by-step guides, go to [0xSplits/protocol](https://github.com/0xSplits/protocol).
+
+Methods that read from or write to the chain still work with your own RPC; methods that use the data API (`DataClient` and a few transaction methods that look up recipients through it) don't. See [which methods still work](packages/splits-sdk/README.md#which-methods-still-work).
+
+Developer tools for integrating with the 0xSplits contracts
 
 ## Packages
 

@@ -58,7 +58,7 @@
   "bugs": {
     "url": "https://github.com/0xSplits/splits-sdk/issues"
   },
-  "homepage": "https://splits.org/protocol/docs/sdk",
+  "homepage": "https://github.com/0xSplits/protocol",
   "peerDependencies": {
     "viem": "^2.0.0"
   },
