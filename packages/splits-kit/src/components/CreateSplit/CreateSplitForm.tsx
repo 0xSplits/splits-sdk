@@ -179,9 +179,9 @@ const CreateSplitForm = ({
     connectedAddress,
   )}`
 
-  const docsLink = `https://splits.org/protocol/docs/core/split${
-    type === 'v1' ? '' : '-v2'
-  }`
+  const docsLink = `https://github.com/0xSplits/protocol/blob/main/docs/split-${
+    type === 'v1' ? 'v1' : 'v2'
+  }.md`
 
   return (
     <div className="space-y-8 flex flex-col">
