@@ -21,6 +21,7 @@ import SplitHeader from '../DisplaySplit/SplitHeader'
 import ChainLogo from '../util/ChainLogo'
 import { IAddress } from '../../types'
 import ComponentLayout from '../util/ComponentLayout'
+import Link from '../util/Link'
 import {
   readFromLocalStorage,
   saveToLocalStorage,
@@ -283,7 +284,19 @@ export const DisplaySplitViaProvider = ({
           }) ||
           (metadataError.name === 'V1MainnetNotSupportedError' && {
             title: 'V1 Mainnet not supported',
-            body: 'This is a v1 split, which is not supported on Mainnet. Please use app.splits.org instead',
+            body: (
+              <>
+                This is a v1 split, which can&apos;t be shown here on Mainnet.
+                To distribute or withdraw, follow the{' '}
+                <Link
+                  href="https://github.com/0xSplits/protocol/blob/main/guides/splits.md#v1-on-ethereum-mainnet"
+                  className="underline"
+                >
+                  Splits protocol guide
+                </Link>
+                .
+              </>
+            ),
           }))
       }
       body={
