@@ -287,7 +287,7 @@ export const DisplaySplitViaProvider = ({
             body: (
               <>
                 This is a v1 split, which can&apos;t be shown here on Mainnet.
-                To distribute or withdraw, follow the{' '}
+                To read and distribute it, follow the{' '}
                 <Link
                   href="https://github.com/0xSplits/protocol/blob/main/guides/splits.md#v1-on-ethereum-mainnet"
                   className="underline"
